@@ -4,3 +4,7 @@
 /.cache/
 *.log
 MUJOCO_LOG.TXT
+/.vscode
+
+# uv环境
+/simu/.venv

@@ -1,4 +1,0 @@
-<!-- 占位文件。待建立新机模型后再启用仿真，需核对闭链、足端、机身与连杆碰撞。 -->
-<mujoco model="DogKing_placeholder">
-  <worldbody/>
-</mujoco>
